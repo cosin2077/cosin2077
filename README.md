@@ -38,7 +38,7 @@ I write things interesting.
 | 🤝 [duoflow](https://github.com/cosin2077/duoflow) · [Website](https://duoflow.baserun.link) | Human + AI 浏览器双人搭档工作流（Chrome MV3 原生扩展）：教一遍就会、Live 视觉接管、实时网页改造、跨页对比与可溯源深度调研。<br>Human + AI browser workflow duo (Chrome MV3): learn-by-demo, Live vision handoff, live page transforms, and traceable research. |
 | 🧠 [memo](https://github.com/cosin2077/memo) · [Website](https://memo.baserun.link) | 受认知科学启发的本地优先 AI Agent 记忆层：双速海马体回忆、离线 Dream 巩固、程序性学习、SQLite FTS5 + `sqlite-vec` 与 MCP。<br>Brain-inspired, local-first AI agent memory: dual-speed recall, offline Dream consolidation, procedural learning, SQLite + MCP. |
 | 🦀 [aigate-rs](https://github.com/cosin2077/aigate-rs) | Rust 重构的 AI API 前置网关：OpenAI / Anthropic / Gemini 原生协议代理、粘性会话调度、Token 并发与 RPM 治理、故障切换与日志面板。<br>A Rust AI API gateway for OpenAI, Anthropic, and Gemini with sticky-session routing, concurrency/RPM governance, failover, and logs. |
-| ⚡ [simio](https://github.com/cosin2077/simio) | AI 原生硬件电路工作台：从自然语言到电路布线、固件仿真与可验证打样底板的一站式闭环。<br>An AI-native electronics workbench from natural language to circuit layout, firmware simulation, and verification. |
+| ⚡ [simio](https://github.com/cosin2077/simio) · [Website](https://simio.baserun.link) | AI 原生硬件电路工作台：从自然语言到电路布线、固件仿真与可验证打样底板的一站式闭环。<br>An AI-native electronics workbench from natural language to circuit layout, firmware simulation, and verification. |
 | 🤖 [neobot](https://github.com/cosin2077/neobot) | 自托管持续对话 Agent + 沙箱云电脑：Web / HTTP / Telegram 共用运行时，支持后台任务、观察云电脑与人工随时接管。<br>A self-hosted continuous conversation agent with a sandboxed cloud computer, background jobs, and human-in-the-loop takeover. |
 
 > 上述「正在打磨」中的仓库目前暂为私有，整理完善后会陆续开源。  
